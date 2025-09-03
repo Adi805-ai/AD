@@ -1,3 +1,3 @@
 # AD
 THIS MY repository<br>
-author - aditya yadav
+author - aditya (yadav
